@@ -18,8 +18,7 @@ POG-Cache automatically pulls price information for various consumer goods acros
 
 ### Prerequisites
 
-- [Node.js](https://nodejs.org/) (LTS version recommended)
-- [Yarn](https://yarnpkg.com/) package manager
+- [Node.js](https://nodejs.org/) (version in `.nvmrc`) with npm
 - Cloudflare account with Workers and R2 access
 - BLS API key (register at [https://www.bls.gov/developers/](https://www.bls.gov/developers/))
 
@@ -28,7 +27,7 @@ POG-Cache automatically pulls price information for various consumer goods acros
 1. Clone the repository
 2. Install dependencies:
    ```
-   yarn install
+   npm ci
    ```
 3. Configure environment variables in your Cloudflare dashboard:
    - `BLS_API_KEY` - Your BLS API key
@@ -42,11 +41,11 @@ POG-Cache automatically pulls price information for various consumer goods acros
   ```
 - Run tests:
   ```
-  yarn test
+  npm test -- --run
   ```
 - Deploy to Cloudflare:
   ```
-  npm deploy
+  npm run deploy
   ```
 
 ## Data Structure
