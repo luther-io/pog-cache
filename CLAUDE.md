@@ -4,8 +4,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Commands
 - **Deploy:** `wrangler deploy`
-- **Dev server:** `wrangler dev` or `yarn dev`
-- **Run all tests:** `yarn test` or `vitest`
+- **Dev server:** `wrangler dev` or `npm run dev`
+- **Run all tests:** `npm test -- --run`
 - **Run single test:** `vitest run test/index.spec.js -t "test description"`
 - **Watch tests:** `vitest watch`
 
@@ -31,7 +31,7 @@ POG-Cache is a Cloudflare Worker that fetches Consumer Price Index (CPI) data fr
 - `POGCACHE_R2_BUCKET` — R2 bucket binding (configured in wrangler.toml)
 
 ### Testing
-Tests use `@cloudflare/vitest-pool-workers` which runs vitest inside the Workers runtime. Config is in `vitest.config.js` with wrangler.toml providing the worker configuration.
+Tests use `@cloudflare/vitest-plugin` to run Vitest inside the Workers runtime. Config is in `vitest.config.mjs` with wrangler.toml providing the worker configuration.
 
 ## Code Style
 - **Formatting:** Tabs, single quotes, semicolons, 140 char print width (see `.prettierrc`)

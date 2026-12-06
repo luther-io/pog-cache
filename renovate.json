@@ -2,5 +2,14 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
     "local>luther-io/renovate-config"
+  ],
+  "packageRules": [
+    {
+      "description": "Review pre-1.0 minor updates for breaking changes",
+      "matchCurrentVersion": "/^0\\./",
+      "matchUpdateTypes": ["minor"],
+      "groupName": null,
+      "automerge": false
+    }
   ]
 }
